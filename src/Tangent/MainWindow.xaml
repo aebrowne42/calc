@@ -1,0 +1,31 @@
+﻿<Window x:Class="Tangent.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Tangent"
+        Width="1240" Height="800" MinWidth="720" MinHeight="560"
+        Background="#1C1D21"
+        WindowStartupLocation="CenterScreen"
+        UseLayoutRounding="True"
+        Focusable="True"
+        Icon="Tangent.ico">
+    <Grid x:Name="Root">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition x:Name="KeypadColumn" Width="400" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Border x:Name="ScreenFrame" Grid.Row="0" Grid.Column="0" Margin="16,16,10,8"
+                CornerRadius="12" Background="#0E0F12" Padding="3"
+                BorderBrush="#33353C" BorderThickness="1">
+            <Border x:Name="ScreenHost" CornerRadius="9" ClipToBounds="True" />
+        </Border>
+
+        <TextBlock x:Name="Hint" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="2"
+                   Margin="20,0,20,10" Foreground="#80858F" FontSize="11.5" TextTrimming="CharacterEllipsis"
+                   Text="F1 Y=   F2 WINDOW   F3 ZOOM   F4 TRACE   F5 GRAPH   F6 TABLE   F7 CALC   F8 MODE   F9 MATH   ·   Esc CLEAR   Ctrl+Q home   Shift+Enter ENTRY   Ctrl+K keypad   ·   drag to pan, wheel to zoom, right-drag to box zoom" />
+    </Grid>
+</Window>

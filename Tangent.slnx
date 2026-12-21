@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Tangent.Engine/Tangent.Engine.csproj" />
+    <Project Path="src/Tangent/Tangent.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Tangent.Engine.Tests/Tangent.Engine.Tests.csproj" />
+  </Folder>
+</Solution>
